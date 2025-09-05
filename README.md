@@ -16,7 +16,7 @@ A NestJS application for automating user management and payment card updates on 
 ## Project setup
 ### Installation 
 ```bash
-$ git clone <your-repo-url>
+$ git clone https://github.com/otimebhor/paramount-automation.git
 
 ```
 
